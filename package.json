@@ -47,7 +47,7 @@
     "release-kit": "github:n8watkins/release-kit#v2.10.1",
     "typescript": "~6.0.2",
     "typescript-eslint": "^8.59.2",
-    "vite": "^8.3.5",
+    "vite": "^8.4.4",
     "vitest": "^5.0.5",
     "wrangler": "^4.157.0"
   }
