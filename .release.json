@@ -1,6 +1,7 @@
 {
   "versionFiles": [],
-  "workflows": "package",
   "repository": "n8watkins/fitflow7",
-  "visibility": "public"
+  "visibility": "public",
+  "level": "light",
+  "branchRules": true
 }
